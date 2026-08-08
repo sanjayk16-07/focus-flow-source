@@ -1,67 +1,67 @@
-# 🎯 DecisionMate
+Personal Chatbot
 
-DecisionMate is a simple and responsive website built using HTML, CSS, and JavaScript. It helps users make quick decisions by randomly selecting one option from multiple choices entered by the user.
+About the Project
 
-🚀 Features
-- Responsive design (Desktop, Tablet, Mobile)
-- Modern and clean user interface
-- Add multiple decision options
-- Random decision picker
-- Dark/Light mode toggle
-- Decision history
-- Smooth animations
-- Easy navigation between pages
+Personal Chatbot is a simple AI chatbot that allows users to chat with an AI and get useful responses.
 
-📂 Project Structure
-```
-DecisionMate/
+Features
+
+- Chat with AI
+- Get AI-generated responses
+- Simple and clean interface
+- Easy to use
+- Fast responses
+
+Technologies Used
+
+- HTML
+- CSS
+- JavaScript
+- Python
+- AI API
+
+Project Structure
+
+Personal-Chatbot/
 │
 ├── index.html
-├── decision.html
-├── about.html
-├── css/
-│   └── style.css
-├── js/
-│   └── script.js
-└── images/
-```
+├── style.css
+├── script.js
+├── app.py
+├── requirements.txt
+└── README.md
 
-🛠 Technologies Used
-- HTML5
-- CSS3
-- JavaScript
+How to Run
 
-🎯 Project Objective
+1. Download or clone the project.
 
-The goal of this project is to create a simple, interactive, and responsive website that helps users make decisions quickly while demonstrating fundamental web development skills using HTML, CSS, and JavaScript.
+2. Open the project folder in VS Code.
 
-📱 Responsive Design
-The website is optimized for:
-- Desktop
-- Tablet
-- Mobile devices
+3. Install the required packages.
 
-⚡ JavaScript Functionalities
-- Random option selection
-- Add and remove options
-- Decision history
-- Dark mode toggle
+pip install -r requirements.txt
 
-📖 How to Use
-1. Open the website.
-2. Go to the Decision page.
-3. Enter two or more options.
-4. Click the **Decide** button.
-5. The website randomly selects one option.
-6. View your previous decisions in the history section.
+4. Add your API key if required.
 
-📌 Future Improvements
-- Save history permanently
-- Share decision results
-- Custom themes
-- Sound effects
-- Animated result wheel
+5. Run the application.
 
-## 👨‍💻 Developed By
+python app.py
 
-Sanjay K
+6. Open the chatbot in your browser.
+
+Purpose
+
+The purpose of this project is to learn how AI chatbots work and how to connect an AI model with a web application.
+
+Future Improvements
+
+- Add chat history
+- Add voice input
+- Add voice output
+- Add dark mode
+- Improve chatbot responses
+- Add user login
+
+Author
+
+Egrovyn
