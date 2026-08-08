@@ -1,34 +1,33 @@
-Personal Chatbot
+FocusFlow
 
 About the Project
 
-Personal Chatbot is a simple AI chatbot that allows users to chat with an AI and get useful responses.
+FocusFlow is a simple study planner designed to help students organize their study tasks and manage their time effectively.
+
+The website provides an easy way to plan daily tasks, track study activities, and stay focused on important work.
 
 Features
 
-- Chat with AI
-- Get AI-generated responses
-- Simple and clean interface
+- Add and manage study tasks
+- Simple study planner
+- Track daily activities
+- Clean and simple user interface
+- Responsive design
 - Easy to use
-- Fast responses
 
 Technologies Used
 
 - HTML
 - CSS
 - JavaScript
-- Python
-- AI API
 
 Project Structure
 
-Personal-Chatbot/
+FocusFlow/
 │
 ├── index.html
 ├── style.css
 ├── script.js
-├── app.py
-├── requirements.txt
 └── README.md
 
 How to Run
@@ -37,30 +36,22 @@ How to Run
 
 2. Open the project folder in VS Code.
 
-3. Install the required packages.
+3. Open index.html in a web browser.
 
-pip install -r requirements.txt
-
-4. Add your API key if required.
-
-5. Run the application.
-
-python app.py
-
-6. Open the chatbot in your browser.
+4. Start adding your study tasks and use the planner.
 
 Purpose
 
-The purpose of this project is to learn how AI chatbots work and how to connect an AI model with a web application.
+The purpose of this project is to create a simple study planning website that helps students organize their work and improve their productivity.
 
 Future Improvements
 
-- Add chat history
-- Add voice input
-- Add voice output
-- Add dark mode
-- Improve chatbot responses
 - Add user login
+- Add task reminders
+- Add a progress dashboard
+- Add dark mode
+- Add study statistics
+- Add notifications
 
 Author
 
